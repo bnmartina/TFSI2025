@@ -1,0 +1,70 @@
+# =======================================================
+# 1. PYTHON / DJANGO
+# =======================================================
+
+# Directorios de entornos virtuales
+venv/
+env/
+*.pyc
+__pycache__/
+*.so
+
+# Archivos de base de datos de Django (SQLite)
+*.sqlite3
+
+# Archivos de la base de datos de sesión y caches
+.DS_Store
+.coverage
+/htmlcov/
+
+# Logs
+*.log
+!history.log
+
+# =======================================================
+# 2. JAVASCRIPT / NODE / REACT
+# =======================================================
+
+# Directorio de dependencias de Node.js
+# Esto es esencial, ya que el contenido puede ser muy grande
+/node_modules
+
+# Archivos de build de React (generalmente 'dist' o 'build')
+# Si tu herramienta de build es Vite, usa 'dist'.
+# Si es Create-React-App, usa 'build'.
+/build
+/dist
+/out
+.parcel-cache
+
+# Archivos temporales de npm/yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# =======================================================
+# 3. ARCHIVOS DE SISTEMA Y CONFIGURACIÓN
+# =======================================================
+
+# macOS
+.DS_Store
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Editores populares
+.vscode/ # Configuración de VS Code (opcional si quieres compartirla)
+.idea/   # Carpetas de JetBrains (PyCharm, WebStorm, etc.)
+
+# =======================================================
+# 4. ARCHIVOS SENSIBLES / CREDENCIALES
+# =======================================================
+
+# Archivos de claves secretas/configuración local
+*.env
+.flaskenv
+.settings.local
+settings_local.py

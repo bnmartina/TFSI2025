@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cálculo de Emisiones</title>
+</head>
+<body>
+    <h1>Cálculo de Emisiones</h1>
+
+    <h2>Totales</h2>
+    <ul>
+        <li>Emisiones con diésel: {{ total_diesel|floatformat:2 }} kg CO₂</li>
+        <li>Emisiones reales (EV): {{ total_ev|floatformat:2 }} kg CO₂</li>
+        <li>CO₂ mitigado: <strong>{{ total_mitigado|floatformat:2 }} kg</strong></li>
+    </ul>
+
+    <h2>Detalle por camión</h2>
+    <table border="1">
+        <tr>
+            <th>Camión</th>
+            <th>Empresa</th>
+            <th>EV (kg CO₂)</th>
+            <th>Diésel (kg CO₂)</th>
+            <th>Mitigado (kg)</th>
+        </tr>
+
+        {% for c in camiones %}
+        <tr>
+            <td>{{ c.camion_id }}</td>
+            <td>{{ c.empresa }}</td>
+            <td>{{ c.emisiones_ev|floatformat:2 }}</td>
+            <td>{{ c.emisiones_diesel_estimadas|floatformat:2 }}</td>
+            <td>{{ c.co2_mitigado|floatformat:2 }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>

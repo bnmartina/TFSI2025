@@ -1,0 +1,35 @@
+<h2>Camiones registrados</h2>
+
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Fecha y hora</th>
+        <th>ID Camión</th>
+        <th>Empresa</th>
+        <th>Tipo de camión</th>
+        <th>Energía cargada (kWh)</th>
+        <th>Punto carga</th>
+        <th>Tipo de carga</th>
+        <th>Distancia (km)</th>
+    </tr>
+
+    {% for c in camiones %}
+    <tr>
+        <td>{{ c.fecha_hora }}</td>
+        <td>{{ c.camion_id }}</td>
+        <td>{{ c.empresa }}</td>
+        <td>{{ c.tipo_camion }}</td>
+        <td>{{ c.energia_cargada_kwh }}</td>
+        <td>{{ c.punto_carga }}</td>
+        <td>{{ c.tipo_carga }}</td>
+        <td>{{ c.distancia_estimada_km }}</td>
+        <td>{{ camion.emisiones_diesel_kg|floatformat:2 }}</td>
+        <td>{{ camion.emisiones_ev_kg|floatformat:2 }}</td>
+        <td>{{ camion.co2_mitigado_kg|floatformat:2 }}</td>
+    </tr>
+    {% endfor %}
+
+    <th>Emisiones Diesel (kg)</th>
+    <th>Emisiones EV (kg)</th>
+    <th>CO₂ Mitigado (kg)</th>
+
+</table>

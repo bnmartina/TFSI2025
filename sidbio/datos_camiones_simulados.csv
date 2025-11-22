@@ -1,0 +1,151 @@
+fecha_hora,camion_id,empresa,tipo_camion,energia_cargada_kwh,punto_carga,tipo_carga,distancia_estimada_km
+2025-01-15 08:10,TRK-1000,EcoTrans,híbrido,200.7,Jama,alimentos,328
+2025-01-15 02:16,TRK-1001,Altiplano Cargo,híbrido,133.9,Palpalá,minerales,328
+2025-01-15 05:30,TRK-1002,TransAndes,eléctrico,142.4,Jama,minerales,328
+2025-01-15 07:44,TRK-1003,Logística Norte,híbrido,188.1,Palpalá,minerales,328
+2025-01-15 06:03,TRK-1004,EcoTrans,eléctrico,176.0,Jama,alimentos,328
+2025-01-15 05:55,TRK-1005,Logística Norte,eléctrico,204.1,Palpalá,productos químicos,328
+2025-01-15 03:57,TRK-1006,Logística Norte,híbrido,146.2,Palpalá,manufacturas,328
+2025-01-15 02:26,TRK-1007,Altiplano Cargo,híbrido,241.0,Palpalá,manufacturas,328
+2025-01-15 01:17,TRK-1008,EcoTrans,híbrido,134.6,Jama,productos químicos,328
+2025-01-15 04:52,TRK-1009,EcoTrans,híbrido,164.3,Jama,minerales,328
+2025-01-15 05:01,TRK-1010,TransAndes,eléctrico,132.8,Jama,productos químicos,328
+2025-01-15 06:07,TRK-1011,LogiTruck,eléctrico,132.1,Jama,alimentos,328
+2025-01-15 08:05,TRK-1012,Altiplano Cargo,híbrido,216.5,Palpalá,minerales,328
+2025-01-15 05:00,TRK-1013,LogiTruck,híbrido,217.4,Palpalá,alimentos,328
+2025-01-15 05:27,TRK-1014,LogiTruck,eléctrico,131.6,Palpalá,productos químicos,328
+2025-01-15 07:55,TRK-1015,LogiTruck,híbrido,136.5,Jama,productos químicos,328
+2025-01-15 03:31,TRK-1016,Altiplano Cargo,eléctrico,185.5,Palpalá,alimentos,328
+2025-01-15 02:35,TRK-1017,Altiplano Cargo,eléctrico,220.9,Jama,productos químicos,328
+2025-01-15 08:52,TRK-1018,LogiTruck,híbrido,164.0,Palpalá,minerales,328
+2025-01-15 06:18,TRK-1019,EcoTrans,eléctrico,201.1,Palpalá,manufacturas,328
+2025-01-15 00:11,TRK-1020,EcoTrans,híbrido,236.9,Palpalá,productos químicos,328
+2025-01-15 04:51,TRK-1021,EcoTrans,eléctrico,194.6,Jama,manufacturas,328
+2025-01-15 05:38,TRK-1022,BioRuta,eléctrico,155.6,Palpalá,alimentos,328
+2025-01-15 02:00,TRK-1023,TransAndes,eléctrico,254.9,Jama,manufacturas,328
+2025-01-15 00:51,TRK-1024,Logística Norte,eléctrico,169.3,Jama,manufacturas,328
+2025-01-15 05:47,TRK-1025,LogiTruck,híbrido,220.7,Jama,manufacturas,328
+2025-01-15 00:04,TRK-1026,EcoTrans,eléctrico,242.8,Jama,productos químicos,328
+2025-01-15 06:12,TRK-1027,TransAndes,híbrido,120.0,Palpalá,productos químicos,328
+2025-01-15 01:16,TRK-1028,EcoTrans,híbrido,191.5,Jama,alimentos,328
+2025-01-15 06:12,TRK-1029,Logística Norte,híbrido,215.3,Jama,minerales,328
+2025-01-15 07:49,TRK-1030,BioRuta,híbrido,171.6,Palpalá,manufacturas,328
+2025-01-15 02:19,TRK-1031,Logística Norte,híbrido,201.7,Palpalá,alimentos,328
+2025-01-15 00:01,TRK-1032,TransAndes,eléctrico,240.3,Jama,minerales,328
+2025-01-15 05:36,TRK-1033,BioRuta,híbrido,142.1,Jama,productos químicos,328
+2025-01-15 07:29,TRK-1034,EcoTrans,eléctrico,122.9,Jama,productos químicos,328
+2025-01-15 00:41,TRK-1035,EcoTrans,híbrido,259.5,Palpalá,manufacturas,328
+2025-01-15 05:02,TRK-1036,BioRuta,eléctrico,189.0,Jama,productos químicos,328
+2025-01-15 01:54,TRK-1037,LogiTruck,eléctrico,258.7,Palpalá,minerales,328
+2025-01-15 02:11,TRK-1038,BioRuta,eléctrico,123.5,Palpalá,productos químicos,328
+2025-01-15 04:51,TRK-1039,Logística Norte,híbrido,256.3,Jama,manufacturas,328
+2025-01-15 01:24,TRK-1040,LogiTruck,híbrido,195.2,Jama,minerales,328
+2025-01-15 03:44,TRK-1041,Logística Norte,eléctrico,151.9,Palpalá,minerales,328
+2025-01-15 04:08,TRK-1042,Logística Norte,híbrido,140.3,Jama,minerales,328
+2025-01-15 04:24,TRK-1043,BioRuta,eléctrico,219.3,Jama,minerales,328
+2025-01-15 05:27,TRK-1044,BioRuta,híbrido,250.2,Palpalá,alimentos,328
+2025-01-15 06:57,TRK-1045,Altiplano Cargo,eléctrico,211.0,Jama,alimentos,328
+2025-01-15 00:20,TRK-1046,EcoTrans,eléctrico,136.9,Jama,alimentos,328
+2025-01-15 01:11,TRK-1047,LogiTruck,híbrido,201.9,Palpalá,manufacturas,328
+2025-01-15 08:23,TRK-1048,EcoTrans,eléctrico,136.3,Palpalá,minerales,328
+2025-01-15 08:53,TRK-1049,EcoTrans,eléctrico,168.1,Palpalá,manufacturas,328
+2025-01-15 04:02,TRK-1050,Altiplano Cargo,híbrido,187.6,Palpalá,alimentos,328
+2025-01-15 02:31,TRK-1051,Altiplano Cargo,eléctrico,248.4,Palpalá,alimentos,328
+2025-01-15 02:50,TRK-1052,EcoTrans,eléctrico,241.2,Palpalá,alimentos,328
+2025-01-15 03:44,TRK-1053,TransAndes,eléctrico,243.1,Jama,minerales,328
+2025-01-15 04:20,TRK-1054,TransAndes,eléctrico,124.1,Jama,alimentos,328
+2025-01-15 07:06,TRK-1055,Logística Norte,eléctrico,199.6,Palpalá,productos químicos,328
+2025-01-15 05:29,TRK-1056,Logística Norte,híbrido,240.3,Jama,productos químicos,328
+2025-01-15 04:41,TRK-1057,TransAndes,híbrido,143.8,Palpalá,productos químicos,328
+2025-01-15 08:59,TRK-1058,Logística Norte,eléctrico,257.1,Jama,productos químicos,328
+2025-01-15 06:52,TRK-1059,TransAndes,eléctrico,240.8,Palpalá,productos químicos,328
+2025-01-15 01:43,TRK-1060,Logística Norte,híbrido,195.9,Palpalá,alimentos,328
+2025-01-15 00:10,TRK-1061,Logística Norte,eléctrico,236.0,Jama,minerales,328
+2025-01-15 00:26,TRK-1062,EcoTrans,híbrido,124.2,Jama,alimentos,328
+2025-01-15 03:35,TRK-1063,Altiplano Cargo,eléctrico,181.7,Palpalá,alimentos,328
+2025-01-15 07:20,TRK-1064,Altiplano Cargo,eléctrico,187.1,Palpalá,productos químicos,328
+2025-01-15 04:26,TRK-1065,Altiplano Cargo,híbrido,175.0,Palpalá,minerales,328
+2025-01-15 00:41,TRK-1066,LogiTruck,eléctrico,121.0,Jama,alimentos,328
+2025-01-15 00:39,TRK-1067,LogiTruck,híbrido,171.5,Palpalá,alimentos,328
+2025-01-15 04:10,TRK-1068,Altiplano Cargo,eléctrico,188.9,Palpalá,manufacturas,328
+2025-01-15 01:33,TRK-1069,TransAndes,híbrido,179.6,Jama,productos químicos,328
+2025-01-15 00:10,TRK-1070,BioRuta,híbrido,169.0,Palpalá,minerales,328
+2025-01-15 01:41,TRK-1071,LogiTruck,eléctrico,257.6,Jama,alimentos,328
+2025-01-15 00:13,TRK-1072,LogiTruck,eléctrico,248.7,Palpalá,alimentos,328
+2025-01-15 06:42,TRK-1073,EcoTrans,híbrido,192.6,Jama,minerales,328
+2025-01-15 02:43,TRK-1074,Altiplano Cargo,eléctrico,122.1,Palpalá,productos químicos,328
+2025-01-15 08:27,TRK-1075,Altiplano Cargo,eléctrico,244.0,Palpalá,productos químicos,328
+2025-01-15 03:21,TRK-1076,TransAndes,eléctrico,214.5,Jama,productos químicos,328
+2025-01-15 08:17,TRK-1077,TransAndes,eléctrico,181.5,Jama,manufacturas,328
+2025-01-15 02:57,TRK-1078,TransAndes,eléctrico,203.5,Jama,alimentos,328
+2025-01-15 04:47,TRK-1079,EcoTrans,híbrido,200.5,Palpalá,alimentos,328
+2025-01-15 08:51,TRK-1080,EcoTrans,eléctrico,216.0,Jama,minerales,328
+2025-01-15 04:20,TRK-1081,Altiplano Cargo,eléctrico,192.3,Jama,alimentos,328
+2025-01-15 05:26,TRK-1082,TransAndes,híbrido,201.0,Palpalá,manufacturas,328
+2025-01-15 04:02,TRK-1083,LogiTruck,eléctrico,159.9,Palpalá,minerales,328
+2025-01-15 00:56,TRK-1084,Logística Norte,eléctrico,244.5,Palpalá,manufacturas,328
+2025-01-15 05:35,TRK-1085,Logística Norte,eléctrico,217.4,Palpalá,alimentos,328
+2025-01-15 03:59,TRK-1086,BioRuta,eléctrico,170.5,Jama,productos químicos,328
+2025-01-15 01:10,TRK-1087,Logística Norte,eléctrico,253.6,Palpalá,productos químicos,328
+2025-01-15 07:48,TRK-1088,BioRuta,eléctrico,169.4,Jama,manufacturas,328
+2025-01-15 07:17,TRK-1089,Altiplano Cargo,eléctrico,175.3,Palpalá,alimentos,328
+2025-01-15 05:01,TRK-1090,Altiplano Cargo,eléctrico,126.3,Palpalá,minerales,328
+2025-01-15 08:35,TRK-1091,TransAndes,híbrido,148.9,Jama,minerales,328
+2025-01-15 05:06,TRK-1092,EcoTrans,híbrido,179.4,Palpalá,manufacturas,328
+2025-01-15 00:50,TRK-1093,EcoTrans,eléctrico,160.5,Jama,manufacturas,328
+2025-01-15 05:38,TRK-1094,LogiTruck,eléctrico,211.9,Palpalá,alimentos,328
+2025-01-15 04:35,TRK-1095,Logística Norte,eléctrico,196.9,Jama,minerales,328
+2025-01-15 04:07,TRK-1096,Altiplano Cargo,eléctrico,148.3,Palpalá,productos químicos,328
+2025-01-15 01:35,TRK-1097,BioRuta,híbrido,181.0,Jama,manufacturas,328
+2025-01-15 08:10,TRK-1098,Logística Norte,eléctrico,192.1,Palpalá,minerales,328
+2025-01-15 06:45,TRK-1099,Altiplano Cargo,híbrido,257.0,Palpalá,alimentos,328
+2025-01-15 07:21,TRK-1100,TransAndes,eléctrico,155.6,Jama,manufacturas,328
+2025-01-15 00:10,TRK-1101,EcoTrans,híbrido,175.7,Palpalá,alimentos,328
+2025-01-15 05:34,TRK-1102,Logística Norte,eléctrico,221.1,Jama,alimentos,328
+2025-01-15 03:29,TRK-1103,Altiplano Cargo,eléctrico,128.8,Palpalá,minerales,328
+2025-01-15 00:40,TRK-1104,TransAndes,eléctrico,212.5,Jama,manufacturas,328
+2025-01-15 02:02,TRK-1105,EcoTrans,eléctrico,154.4,Jama,alimentos,328
+2025-01-15 08:02,TRK-1106,EcoTrans,eléctrico,256.2,Palpalá,minerales,328
+2025-01-15 04:07,TRK-1107,Logística Norte,eléctrico,207.7,Jama,alimentos,328
+2025-01-15 02:04,TRK-1108,Altiplano Cargo,híbrido,192.6,Jama,minerales,328
+2025-01-15 08:36,TRK-1109,Altiplano Cargo,híbrido,179.0,Palpalá,alimentos,328
+2025-01-15 08:36,TRK-1110,Altiplano Cargo,eléctrico,179.9,Palpalá,manufacturas,328
+2025-01-15 00:46,TRK-1111,LogiTruck,híbrido,130.6,Palpalá,minerales,328
+2025-01-15 03:49,TRK-1112,BioRuta,eléctrico,192.5,Palpalá,productos químicos,328
+2025-01-15 06:55,TRK-1113,LogiTruck,eléctrico,255.1,Palpalá,alimentos,328
+2025-01-15 03:36,TRK-1114,TransAndes,eléctrico,183.5,Palpalá,productos químicos,328
+2025-01-15 08:59,TRK-1115,TransAndes,híbrido,180.6,Palpalá,alimentos,328
+2025-01-15 03:09,TRK-1116,Logística Norte,híbrido,142.9,Jama,minerales,328
+2025-01-15 01:32,TRK-1117,TransAndes,eléctrico,187.2,Palpalá,manufacturas,328
+2025-01-15 02:14,TRK-1118,BioRuta,eléctrico,210.7,Palpalá,alimentos,328
+2025-01-15 07:50,TRK-1119,Logística Norte,híbrido,137.3,Palpalá,productos químicos,328
+2025-01-15 03:44,TRK-1120,EcoTrans,eléctrico,252.1,Jama,productos químicos,328
+2025-01-15 00:05,TRK-1121,TransAndes,híbrido,258.3,Jama,alimentos,328
+2025-01-15 05:05,TRK-1122,EcoTrans,híbrido,213.6,Palpalá,alimentos,328
+2025-01-15 06:19,TRK-1123,Logística Norte,eléctrico,231.8,Jama,alimentos,328
+2025-01-15 04:11,TRK-1124,BioRuta,eléctrico,255.4,Palpalá,productos químicos,328
+2025-01-15 01:31,TRK-1125,Logística Norte,eléctrico,176.1,Palpalá,alimentos,328
+2025-01-15 04:23,TRK-1126,Altiplano Cargo,eléctrico,176.9,Palpalá,productos químicos,328
+2025-01-15 08:45,TRK-1127,TransAndes,híbrido,259.7,Palpalá,minerales,328
+2025-01-15 08:55,TRK-1128,LogiTruck,híbrido,140.4,Jama,alimentos,328
+2025-01-15 03:36,TRK-1129,EcoTrans,híbrido,245.9,Palpalá,manufacturas,328
+2025-01-15 01:48,TRK-1130,LogiTruck,eléctrico,187.3,Palpalá,minerales,328
+2025-01-15 04:20,TRK-1131,LogiTruck,híbrido,212.8,Palpalá,manufacturas,328
+2025-01-15 04:19,TRK-1132,Logística Norte,híbrido,158.0,Jama,minerales,328
+2025-01-15 01:22,TRK-1133,LogiTruck,híbrido,205.8,Palpalá,alimentos,328
+2025-01-15 01:42,TRK-1134,LogiTruck,eléctrico,210.2,Palpalá,minerales,328
+2025-01-15 03:12,TRK-1135,LogiTruck,híbrido,120.1,Jama,productos químicos,328
+2025-01-15 02:27,TRK-1136,TransAndes,híbrido,143.6,Jama,alimentos,328
+2025-01-15 01:19,TRK-1137,TransAndes,eléctrico,238.5,Jama,alimentos,328
+2025-01-15 01:32,TRK-1138,EcoTrans,eléctrico,220.4,Jama,productos químicos,328
+2025-01-15 01:42,TRK-1139,BioRuta,híbrido,249.4,Jama,manufacturas,328
+2025-01-15 08:11,TRK-1140,EcoTrans,eléctrico,208.4,Palpalá,productos químicos,328
+2025-01-15 04:06,TRK-1141,BioRuta,eléctrico,221.5,Jama,manufacturas,328
+2025-01-15 03:20,TRK-1142,TransAndes,híbrido,244.0,Palpalá,minerales,328
+2025-01-15 00:06,TRK-1143,BioRuta,híbrido,206.0,Palpalá,alimentos,328
+2025-01-15 01:34,TRK-1144,Logística Norte,híbrido,126.6,Jama,manufacturas,328
+2025-01-15 01:10,TRK-1145,LogiTruck,híbrido,134.8,Jama,manufacturas,328
+2025-01-15 03:40,TRK-1146,BioRuta,eléctrico,252.7,Jama,productos químicos,328
+2025-01-15 06:25,TRK-1147,EcoTrans,eléctrico,173.9,Jama,productos químicos,328
+2025-01-15 03:38,TRK-1148,EcoTrans,híbrido,184.5,Palpalá,alimentos,328
+2025-01-15 00:24,TRK-1149,LogiTruck,híbrido,172.6,Palpalá,productos químicos,328
